@@ -1,0 +1,20 @@
+{
+  "name": "gingerco-pro",
+  "version": "1.0.0",
+  "description": "Ginger & Co. - Afrobeats Fitness Cycling",
+  "main": "index.js",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required for static site'"
+  },
+  "keywords": ["afrobeats", "fitness", "cycling", "vienna"],
+  "author": "Ginger & Co.",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}

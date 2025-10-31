@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Ginger & Co. Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/admin/css/admin.css">
+</head>
+<body class="dashboard-page">
+    <!-- Header -->
+    <header class="admin-header">
+        <div class="header-container">
+            <div class="header-left">
+                <img src="https://res.cloudinary.com/dxhfgtzte/image/upload/v1735654029/Ginger_logo_1_l0s1ql.png" alt="Ginger & Co." class="header-logo">
+                <h1>Admin Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <span id="userEmail" class="user-email"></span>
+                <button id="logoutBtn" class="btn-secondary">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+        <div class="container">
+            <!-- Navigation Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="content">Website Content</button>
+                <button class="tab-btn" data-tab="tickets">Ticket Management</button>
+            </div>
+
+            <!-- Content Tab -->
+            <div id="contentTab" class="tab-content active">
+                <div class="section-header">
+                    <h2>Website Content Management</h2>
+                    <p>Edit your website text and information</p>
+                </div>
+
+                <form id="contentForm" class="admin-form">
+                    <!-- Homepage Hero -->
+                    <div class="form-section">
+                        <h3>Homepage Hero Section</h3>
+                        <div class="form-group">
+                            <label for="heroTitle">Hero Title</label>
+                            <input type="text" id="heroTitle" name="homepage.hero.title">
+                        </div>
+                        <div class="form-group">
+                            <label for="heroSubtitle">Hero Subtitle</label>
+                            <input type="text" id="heroSubtitle" name="homepage.hero.subtitle">
+                        </div>
+                        <div class="form-group">
+                            <label for="heroDescription">Hero Description</label>
+                            <textarea id="heroDescription" name="homepage.hero.description" rows="3"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- About Section -->
+                    <div class="form-section">
+                        <h3>About Section</h3>
+                        <div class="form-group">
+                            <label for="aboutTitle">About Title</label>
+                            <input type="text" id="aboutTitle" name="homepage.about.title">
+                        </div>
+                        <div class="form-group">
+                            <label for="aboutDescription">About Description</label>
+                            <textarea id="aboutDescription" name="homepage.about.description" rows="4"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="aboutMission">Mission Statement</label>
+                            <textarea id="aboutMission" name="homepage.about.mission" rows="3"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="form-section">
+                        <h3>Contact Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactEmail">Contact Email</label>
+                                <input type="email" id="contactEmail" name="homepage.contact.email">
+                            </div>
+                            <div class="form-group">
+                                <label for="eventsEmail">Events Email</label>
+                                <input type="email" id="eventsEmail" name="homepage.contact.eventsEmail">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="instagram">Instagram URL</label>
+                                <input type="url" id="instagram" name="homepage.contact.instagram">
+                            </div>
+                            <div class="form-group">
+                                <label for="tiktok">TikTok URL</label>
+                                <input type="url" id="tiktok" name="homepage.contact.tiktok">
+                            </div>
+                            <div class="form-group">
+                                <label for="linkedin">LinkedIn URL</label>
+                                <input type="url" id="linkedin" name="homepage.contact.linkedin">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Events Page -->
+                    <div class="form-section">
+                        <h3>Events Page</h3>
+                        <div class="form-group">
+                            <label for="eventsHeroTitle">Events Hero Title</label>
+                            <input type="text" id="eventsHeroTitle" name="events.hero.title">
+                        </div>
+                        <div class="form-group">
+                            <label for="eventsHeroSubtitle">Events Hero Subtitle</label>
+                            <input type="text" id="eventsHeroSubtitle" name="events.hero.subtitle">
+                        </div>
+                        <div class="form-group">
+                            <label for="eventName">Main Event Name</label>
+                            <input type="text" id="eventName" name="events.mainEvent.name">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="eventDate">Event Date</label>
+                                <input type="text" id="eventDate" name="events.mainEvent.date">
+                            </div>
+                            <div class="form-group">
+                                <label for="eventVenue">Venue</label>
+                                <input type="text" id="eventVenue" name="events.mainEvent.venue">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="eventTime">Time</label>
+                                <input type="text" id="eventTime" name="events.mainEvent.time">
+                            </div>
+                            <div class="form-group">
+                                <label for="eventDuration">Duration</label>
+                                <input type="text" id="eventDuration" name="events.mainEvent.duration">
+                            </div>
+                            <div class="form-group">
+                                <label for="eventFormat">Format</label>
+                                <input type="text" id="eventFormat" name="events.mainEvent.format">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventCapacity">Capacity</label>
+                            <input type="text" id="eventCapacity" name="events.mainEvent.capacity">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">
+                            <span class="btn-text">Save Changes</span>
+                            <span class="btn-loader" style="display: none;">
+                                <span class="spinner"></span> Saving...
+                            </span>
+                        </button>
+                        <div id="contentSuccess" class="success-message" style="display: none;">
+                            Content updated successfully!
+                        </div>
+                        <div id="contentError" class="error-message" style="display: none;"></div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Tickets Tab -->
+            <div id="ticketsTab" class="tab-content">
+                <div class="section-header">
+                    <h2>Ticket Management</h2>
+                    <p>Add, edit, or remove ticket types</p>
+                </div>
+
+                <div id="ticketsList" class="tickets-list">
+                    <!-- Tickets will be loaded here dynamically -->
+                </div>
+
+                <button id="addTicketBtn" class="btn-secondary">+ Add New Ticket</button>
+
+                <div class="form-actions">
+                    <button id="saveTicketsBtn" class="btn-primary">
+                        <span class="btn-text">Save All Tickets</span>
+                        <span class="btn-loader" style="display: none;">
+                            <span class="spinner"></span> Saving...
+                        </span>
+                    </button>
+                    <div id="ticketsSuccess" class="success-message" style="display: none;">
+                        Tickets updated successfully!
+                    </div>
+                    <div id="ticketsError" class="error-message" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/admin/js/dashboard.js"></script>
+</body>
+</html>

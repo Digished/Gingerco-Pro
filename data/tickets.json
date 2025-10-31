@@ -1,0 +1,54 @@
+{
+  "tickets": [
+    {
+      "id": "1",
+      "name": "Single Session",
+      "price": "25",
+      "currency": "EUR",
+      "description": "One 45-minute Afrobeats cycling session",
+      "features": [
+        "45-minute session",
+        "Premium bike rental",
+        "Water bottle included",
+        "Towel service"
+      ],
+      "available": true,
+      "maxQuantity": 30
+    },
+    {
+      "id": "2",
+      "name": "5-Class Pass",
+      "price": "110",
+      "currency": "EUR",
+      "description": "Five sessions to use within 3 months",
+      "features": [
+        "5 cycling sessions",
+        "Valid for 3 months",
+        "Premium bike rental",
+        "Water bottle included",
+        "Towel service",
+        "Priority booking"
+      ],
+      "available": true,
+      "maxQuantity": 10
+    },
+    {
+      "id": "3",
+      "name": "Monthly Unlimited",
+      "price": "150",
+      "currency": "EUR",
+      "description": "Unlimited sessions for 30 days",
+      "features": [
+        "Unlimited sessions",
+        "Valid for 30 days",
+        "Premium bike rental",
+        "Water bottle included",
+        "Towel service",
+        "Priority booking",
+        "Exclusive community events"
+      ],
+      "available": true,
+      "maxQuantity": 5
+    }
+  ]
+}

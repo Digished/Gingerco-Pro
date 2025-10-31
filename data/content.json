@@ -1,0 +1,43 @@
+{
+  "homepage": {
+    "hero": {
+      "title": "Ginger & Co.",
+      "subtitle": "Vienna's Premier Afrobeats Fitness Cycling Experience",
+      "description": "Join us for an electrifying fusion of high-energy cycling and infectious Afrobeats rhythms"
+    },
+    "about": {
+      "title": "About Ginger & Co.",
+      "description": "Ginger & Co. is Vienna's first and only Afrobeats-inspired fitness cycling experience. We bring together the infectious energy of Afrobeats music with the intensity of indoor cycling to create an unforgettable workout experience.",
+      "mission": "Our mission is to create an inclusive, energetic community that celebrates African culture through fitness and music."
+    },
+    "contact": {
+      "email": "info@gingerandco.at",
+      "eventsEmail": "events@gingerandco.at",
+      "instagram": "https://www.instagram.com/gingerandco.at",
+      "tiktok": "https://www.tiktok.com/@gingerandco.at",
+      "linkedin": "https://www.linkedin.com/company/ginger-co"
+    }
+  },
+  "events": {
+    "hero": {
+      "title": "Upcoming Events",
+      "subtitle": "Experience the Energy"
+    },
+    "mainEvent": {
+      "name": "Ginger & Co. Afrobeats Cycling Session",
+      "date": "Various Dates",
+      "venue": "Premium Vienna Cycling Studio",
+      "time": "Multiple Sessions Available",
+      "duration": "45-60 minutes",
+      "format": "High-Intensity Indoor Cycling",
+      "capacity": "Limited Spots Available",
+      "highlights": [
+        "Professional cycling instructors",
+        "Curated Afrobeats playlist",
+        "Premium cycling equipment",
+        "Community atmosphere",
+        "Post-workout refreshments"
+      ]
+    }
+  }
+}

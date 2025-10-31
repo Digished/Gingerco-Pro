@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gingerandco.at",
+      "password": "$2b$10$rZ1qT6vJ5K.xP3qW8nF7XeF4Y2zL9tH8vN6wD4xC5mE7rA9sB1oK2",
+      "role": "admin",
+      "createdAt": "2025-10-31T00:00:00.000Z"
+    }
+  ]
+}
